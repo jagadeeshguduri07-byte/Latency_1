@@ -1,0 +1,6 @@
+.env
+venv4/
+.tmp/
+__pycache__/
+*.py[cod]
+agent_errors.log
